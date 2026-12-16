@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura Millhouse Data",
+        "description": "Seleziona gli osservatori pubblici da monitorare in Home Assistant. Nessuna API key richiesta.",
+        "data": {
+          "trackers": "Osservatori",
+          "scan_interval": "Intervallo di aggiornamento (minuti)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile raggiungere Millhouse Data (/network-data.json). Riprova più tardi.",
+      "no_trackers_selected": "Seleziona almeno un osservatorio."
+    },
+    "abort": {
+      "already_configured": "Millhouse Data è già configurato. Usa Configura (Opzioni) per modificare gli osservatori."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni Millhouse Data",
+        "description": "Aggiorna gli osservatori monitorati e l'intervallo di polling (30–60 minuti).",
+        "data": {
+          "trackers": "Osservatori",
+          "scan_interval": "Intervallo di aggiornamento (minuti)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile raggiungere Millhouse Data (/network-data.json). Riprova più tardi.",
+      "no_trackers_selected": "Seleziona almeno un osservatorio."
+    }
+  }
+}

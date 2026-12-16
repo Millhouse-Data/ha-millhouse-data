@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Millhouse Data",
+        "description": "Select the public-data observatories to monitor in Home Assistant. No API key required.",
+        "data": {
+          "trackers": "Observatories",
+          "scan_interval": "Polling interval (minutes)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach Millhouse Data (/network-data.json). Please try again later.",
+      "no_trackers_selected": "Select at least one observatory."
+    },
+    "abort": {
+      "already_configured": "Millhouse Data is already configured. Use Configure (Options) to edit your selected observatories."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Millhouse Data Options",
+        "description": "Update your monitored observatories and polling interval (30–60 minutes).",
+        "data": {
+          "trackers": "Observatories",
+          "scan_interval": "Polling interval (minutes)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach Millhouse Data (/network-data.json). Please try again later.",
+      "no_trackers_selected": "Select at least one observatory."
+    }
+  }
+}
