@@ -26,5 +26,6 @@ HUB_ICONS: dict[str, str] = {
     "flights-trains-strikes": "mdi:train-car",
     "weather-earthquakes": "mdi:weather-lightning-rainy",
     "recalls-safety": "mdi:shield-alert",
+    "housing-money": "mdi:home-city",
     "space-sky": "mdi:rocket-launch",
 }

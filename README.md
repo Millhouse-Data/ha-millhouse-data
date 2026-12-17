@@ -41,7 +41,7 @@ Each selected observatory creates a `sensor.millhouse_data_<slug>` entity:
 | `details_url` | Direct URL to the full observatory page on `millhousedata.com`. |
 | `slug` | Observatory identifier. |
 | `country` | ISO country code (`IT`, `US`, `FR`, `GB`, `CA`, `DE`, `AU`, `NZ`, `CH`, `IE`, `NO`, `FI`, `AT`, `ES`, `NL`, or `XX` for global). |
-| `hub` | Topic hub slug (`energy-fuel`, `weather-earthquakes`, `flights-trains-strikes`, `recalls-safety`, `schools-colleges`, `space-sky`). |
+| `hub` | Topic hub slug (`energy-fuel`, `weather-earthquakes`, `flights-trains-strikes`, `recalls-safety`, `schools-colleges`, `housing-money`, `space-sky`). |
 | `source_status` | Upstream feed status (`operational` or `delayed`). |
 | `latest_reading` | Raw synthetic headline from `/network-data.json`. |
 | `alert_count` | Numeric active item/alert count when applicable, otherwise `null`. |
